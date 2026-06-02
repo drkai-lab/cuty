@@ -27,6 +27,13 @@ A cute, pastel pink & cream yellow color theme for [OpenCode](https://opencode.a
 
 ### Installation
 
+#### Step 0: Clone this repository
+
+```bash
+git clone https://github.com/drkai-lab/cuty.git
+cd cuty
+```
+
 #### Option 1: Quick install (recommended)
 
 Copy the theme file to your OpenCode config:
@@ -86,6 +93,13 @@ Set it in your terminal emulator's font settings.
 - 🖥️ **ターミナルネイティブ** — IDE不要、truecolor対応ターミナルで動作
 
 ### インストール方法
+
+#### 手順0：リポジトリをクローン
+
+```bash
+git clone https://github.com/drkai-lab/cuty.git
+cd cuty
+```
 
 #### 方法1：クイックインストール（推奨）
 
@@ -147,6 +161,13 @@ Copy-Item kawaii.json -Destination $dir
 
 ### 安装方法
 
+#### 步骤0：克隆仓库
+
+```bash
+git clone https://github.com/drkai-lab/cuty.git
+cd cuty
+```
+
 #### 方式1：快速安装（推荐）
 
 将主题文件复制到OpenCode配置目录：
@@ -207,6 +228,13 @@ Copy-Item kawaii.json -Destination $dir
 
 ### Instalación
 
+#### Paso 0: Clonar el repositorio
+
+```bash
+git clone https://github.com/drkai-lab/cuty.git
+cd cuty
+```
+
 #### Opción 1: Instalación rápida (recomendada)
 
 Copia el archivo del tema a la configuración de OpenCode:
@@ -265,6 +293,13 @@ Configúrala en los ajustes de fuente de tu emulador de terminal.
 - 🖥️ **Работает в терминале** — не требует IDE, поддерживает truecolor
 
 ### Установка
+
+#### Шаг 0: Клонировать репозиторий
+
+```bash
+git clone https://github.com/drkai-lab/cuty.git
+cd cuty
+```
 
 #### Способ 1: Быстрая установка (рекомендуется)
 
